@@ -173,4 +173,4 @@ gradle clean
 
 Разработчик: <Aisha>
 
-Год: 2026
+Год: 2026"# SnakeGame" 
