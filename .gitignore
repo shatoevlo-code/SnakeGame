@@ -1,5 +1,26 @@
+# Gradle
 .gradle/
 build/
+
+# Java
 *.class
+*.jar
+*.log
+
+# IntelliJ IDEA
 .idea/
+*.iml
 out/
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+
+# macOS
+.DS_Store
+
+# Game records
+records.dat
+highscore.txt

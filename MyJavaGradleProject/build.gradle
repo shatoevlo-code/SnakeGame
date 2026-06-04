@@ -13,7 +13,7 @@ java {
     }
 }
 
-def javafxVersion = "19.0.2.1"
+def javafxVersion = "21"
 def javafxPlatform = "win"
 
 dependencies {
